@@ -20,14 +20,20 @@
 body {
     font-family: 'Festive','Libre Bodoni';
     text-align: center;
+    background-image: url('images/bg.png');
 }
 
 h1 {
   font-size: 50px;
+  color:#e95c5c;
+}
+
+h2 {
+  color:white;
 }
 
 #tree-container {
-    max-width: 50rem;
+    max-width: 42rem;
     display: flex;
     margin: auto auto;
 }
@@ -63,5 +69,5 @@ h1 {
 }
 
 .important-text{
-  color:#ff0a2b;
+  color:#ffffff;
 }
