@@ -22,24 +22,32 @@ body {
     text-align: center;
 }
 
+h1 {
+  font-size: 50px;
+}
+
 #tree-container {
-    max-width: 20rem;
+    max-width: 50rem;
     display: flex;
-    margin: auto;
+    margin: auto auto;
 }
 
 #tree {
-    width: 1350px;
-    height:1080px;
+    display: inline-block;
+    max-width: 1350px;
+    height: 1080px;
     margin-top: 2rem;
 }
 
 #star {
+    display: inline-block;
     position: relative;
-    margin: 0 -13rem;
-    font-size: 5rem;
+    margin: 0 -30rem;
+    font-size: 4rem;
+    z-index: 5;
     cursor: pointer;
 }
+
 
 #decorations{
   display: inline-block;
@@ -55,5 +63,5 @@ body {
 }
 
 .important-text{
-  color:#5bc0de;
+  color:#ff0a2b;
 }

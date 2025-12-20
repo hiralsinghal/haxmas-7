@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
   
         for(let i = 0; i < daysTilChristmas; i++){  
             const randomImg= ornamentImg[Math.floor(Math.random()*18)]  
-            decorations.innerHTML += `<img src="img/ornaments/${randomImg}" class="ornament" id="ornament${i}">`;  
+            decorations.innerHTML += `<img src="images${randomImg}" class="ornament" id="ornament${i}">`;  
             const ornament = document.getElementById("ornament"+i);    
             ornament.style.marginLeft = (Math.random()*10+4)+"rem";  
             ornament.style.marginTop = (Math.random()*2+3)+"rem";  
